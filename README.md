@@ -1,4 +1,4 @@
-### Frontend Web Developer | Linux Enthusiast
+### Software Engineer | Linux Enthusiast
 
 I love learning new things and exploring Linux.
 
